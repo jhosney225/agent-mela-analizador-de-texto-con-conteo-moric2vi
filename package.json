@@ -1,0 +1,6 @@
+{
+  "name": "agent-mela-analizador-de-texto-con-conteo-moric2vi",
+  "version": "1.0.0",
+  "description": "Proyecto de Mela [Gen6]: analizador de texto con conteo de palabras y estadisticas",
+  "main": "index.js"
+}
